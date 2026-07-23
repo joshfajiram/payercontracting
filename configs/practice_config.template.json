@@ -1,0 +1,38 @@
+{
+  "_comment": "Practice profile for the payer contracting letter. Copy this file per practice, fill in every null. Any field left null renders as a yellow-highlighted [PLACEHOLDER] in the generated letter.",
+
+  "practice_name": null,
+  "practice_short_name": null,
+  "specialty_description": "Family Medicine group comprised of multiple dedicated providers",
+  "founding_year": null,
+  "market_area": null,
+
+  "years_since_last_increase": null,
+  "cost_increase_pct": null,
+  "requested_increase_pct": null,
+
+  "contact_name": null,
+  "contact_title": null,
+  "contact_phone": null,
+  "contact_email": null,
+
+  "letter_date": null,
+  "data_period_label": null,
+
+  "hedis_measures": ["C11", "D12", "C16", "DMC22"],
+
+  "payers": {
+    "BCBS-SC": {
+      "display_name": "BlueCross BlueShield of South Carolina",
+      "short_name": "BCBS"
+    },
+    "United Healthcare": {
+      "display_name": "UnitedHealthcare",
+      "short_name": "UHC"
+    },
+    "Humana": {
+      "display_name": "Humana",
+      "short_name": "Humana"
+    }
+  }
+}

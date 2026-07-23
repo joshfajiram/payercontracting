@@ -1,0 +1,16 @@
+{
+  "_comment": "CMS Medicare Advantage Star Rating cut points and measure weights. Values below were taken from the approved sample letter (2024/2025 cycle). CMS revises cut points annually - UPDATE THIS FILE EACH YEAR from the CMS Star Ratings Technical Notes. two_star/three_star cut points are needed to compute a rating below 4 stars; where null, the letter shows [TBD] for measures scoring under the 4-star threshold.",
+  "measures": {
+    "C01": {"name": "Breast Cancer Screening", "two_star": null, "three_star": null, "four_star": 0.75, "five_star": 0.82, "weight": 1},
+    "C02": {"name": "Colorectal Cancer Screening", "two_star": null, "three_star": null, "four_star": 0.75, "five_star": 0.83, "weight": 1},
+    "C09": {"name": "Eye Exam for Patients with Diabetes", "two_star": null, "three_star": null, "four_star": 0.77, "five_star": 0.83, "weight": 1},
+    "C10": {"name": "Glycemic Status Assessment for Patients with Diabetes", "two_star": null, "three_star": 0.72, "four_star": 0.84, "five_star": 0.90, "weight": 3},
+    "C16": {"name": "Statin Therapy for Patients with Cardiovascular Disease", "two_star": 0.80, "three_star": 0.84, "four_star": 0.88, "five_star": 0.92, "weight": 1},
+    "D08": {"name": "Medication Adherence for Diabetes Medications", "two_star": null, "three_star": null, "four_star": 0.87, "five_star": 0.91, "weight": 3},
+    "D09": {"name": "Medication Adherence for Hypertension (RAS antagonists)", "two_star": null, "three_star": null, "four_star": 0.90, "five_star": 0.92, "weight": 3},
+    "D10": {"name": "Medication Adherence for Cholesterol (Statins)", "two_star": null, "three_star": null, "four_star": 0.89, "five_star": 0.93, "weight": 3},
+    "D12": {"name": "Statin Use in Persons with Diabetes", "two_star": 0.80, "three_star": 0.85, "four_star": 0.89, "five_star": 0.93, "weight": 1},
+    "P01": {"name": "Getting Needed Care", "two_star": null, "three_star": null, "four_star": 0.93, "five_star": 0.96, "weight": 2},
+    "P02": {"name": "Care Coordination", "two_star": null, "three_star": null, "four_star": 0.90, "five_star": 0.93, "weight": 2}
+  }
+}
